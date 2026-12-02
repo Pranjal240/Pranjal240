@@ -26,6 +26,7 @@
 <text x="596" y="60" class="lb">Sep</text>
 <text x="652" y="60" class="lb">Oct</text>
 <text x="722" y="60" class="lb">Nov</text>
+<text x="778" y="60" class="lb">Dec</text>
 <rect x="50" y="66" width="11" height="11" rx="2" fill="#EBEDF0" class="cl" style="animation:pp .05s 0.000s forwards"/>
 <rect x="50" y="80" width="11" height="11" rx="2" fill="#EBEDF0" class="cl" style="animation:pp .05s 0.025s forwards"/>
 <rect x="50" y="94" width="11" height="11" rx="2" fill="#EBEDF0" class="cl" style="animation:pp .05s 0.050s forwards"/>
@@ -392,4 +393,6 @@
 <rect x="764" y="150" width="11" height="11" rx="2" fill="#8B5CF6" class="cl" style="animation:pp .05s 1.425s forwards"/>
 <rect x="778" y="66" width="11" height="11" rx="2" fill="#9CA3AF" class="cl" style="animation:pp .05s 1.300s forwards"/>
 <rect x="778" y="80" width="11" height="11" rx="2" fill="#EBEDF0" class="cl" style="animation:pp .05s 1.325s forwards"/>
+<rect x="778" y="94" width="11" height="11" rx="2" fill="#EBEDF0" class="cl" style="animation:pp .05s 1.350s forwards"/>
+<rect x="778" y="108" width="11" height="11" rx="2" fill="#EBEDF0" class="cl" style="animation:pp .05s 1.375s forwards"/>
 </svg>
